@@ -1,0 +1,15 @@
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\ggml-cpu.c;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\ggml-cpu\ggml-cpu.c.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\ggml-cpu.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\ggml-cpu\ggml-cpu.cpp.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\repack.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\ggml-cpu\repack.cpp.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\hbm.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\hbm.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\quants.c;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\ggml-cpu\quants.c.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\traits.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\traits.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\amx\amx.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\amx.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\amx\mmq.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\mmq.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\binary-ops.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\binary-ops.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\unary-ops.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\unary-ops.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\vec.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\vec.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\ops.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\ops.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\llamafile\sgemm.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\sgemm.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\arch\x86\quants.c;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\ggml-cpu\arch\x86\quants.c.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-cpu\arch\x86\repack.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-cpu.dir\Release\ggml-cpu\arch\x86\repack.cpp.obj

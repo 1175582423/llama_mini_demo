@@ -1,0 +1,15 @@
+D:/project/my_project/llama_test/build/CMakeFiles/llama_demo.dir
+D:/project/my_project/llama_test/build/CMakeFiles/INSTALL.dir
+D:/project/my_project/llama_test/build/CMakeFiles/ALL_BUILD.dir
+D:/project/my_project/llama_test/build/CMakeFiles/ZERO_CHECK.dir
+D:/project/my_project/llama_test/build/tools/llama.cpp/CMakeFiles/INSTALL.dir
+D:/project/my_project/llama_test/build/tools/llama.cpp/CMakeFiles/ALL_BUILD.dir
+D:/project/my_project/llama_test/build/tools/llama.cpp/ggml/CMakeFiles/INSTALL.dir
+D:/project/my_project/llama_test/build/tools/llama.cpp/ggml/CMakeFiles/ALL_BUILD.dir
+D:/project/my_project/llama_test/build/tools/llama.cpp/ggml/src/CMakeFiles/ggml-base.dir
+D:/project/my_project/llama_test/build/tools/llama.cpp/ggml/src/CMakeFiles/ggml.dir
+D:/project/my_project/llama_test/build/tools/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir
+D:/project/my_project/llama_test/build/tools/llama.cpp/ggml/src/CMakeFiles/INSTALL.dir
+D:/project/my_project/llama_test/build/tools/llama.cpp/ggml/src/ggml-cpu/CMakeFiles/INSTALL.dir
+D:/project/my_project/llama_test/build/tools/llama.cpp/src/CMakeFiles/llama.dir
+D:/project/my_project/llama_test/build/tools/llama.cpp/src/CMakeFiles/INSTALL.dir

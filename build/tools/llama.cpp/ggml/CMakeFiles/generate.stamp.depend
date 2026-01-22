@@ -1,0 +1,25 @@
+# CMake generation dependency list for this directory.
+D:/project/my_project/llama_test/build/CMakeFiles/3.30.3/CMakeASMCompiler.cmake
+D:/project/my_project/llama_test/tools/llama.cpp/ggml/CMakeLists.txt
+D:/project/my_project/llama_test/tools/llama.cpp/ggml/cmake/ggml-config.cmake.in
+D:/software/cmake/share/cmake-3.30/Modules/BasicConfigVersion-SameMajorVersion.cmake.in
+D:/software/cmake/share/cmake-3.30/Modules/CMakeASMCompiler.cmake.in
+D:/software/cmake/share/cmake-3.30/Modules/CMakeASMInformation.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CMakeCompilerIdDetection.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CMakeDetermineASMCompiler.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CMakeDetermineCompiler.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CMakeFindBinUtils.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CMakePackageConfigHelpers.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CMakeTestASMCompiler.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CheckCSourceCompiles.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CheckIncludeFile.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CheckIncludeFileCXX.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CheckLibraryExists.cmake
+D:/software/cmake/share/cmake-3.30/Modules/Compiler/MSVC-ASM.cmake
+D:/software/cmake/share/cmake-3.30/Modules/FindPackageHandleStandardArgs.cmake
+D:/software/cmake/share/cmake-3.30/Modules/FindPackageMessage.cmake
+D:/software/cmake/share/cmake-3.30/Modules/FindThreads.cmake
+D:/software/cmake/share/cmake-3.30/Modules/GNUInstallDirs.cmake
+D:/software/cmake/share/cmake-3.30/Modules/Internal/CheckSourceCompiles.cmake
+D:/software/cmake/share/cmake-3.30/Modules/WriteBasicConfigVersionFile.cmake

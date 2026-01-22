@@ -1,0 +1,10 @@
+prefix=C:/Program Files/llama_inference_demo
+exec_prefix=C:/Program Files/llama_inference_demo
+libdir=C:/Program Files/llama_inference_demo/lib
+includedir=C:/Program Files/llama_inference_demo/include
+
+Name: llama
+Description: Port of Facebook's LLaMA model in C/C++
+Version: 0.0.7786
+Libs: -L${libdir} -lggml -lggml-base -lllama
+Cflags: -I${includedir}

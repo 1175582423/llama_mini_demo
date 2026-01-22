@@ -1,0 +1,16 @@
+# CMake generation dependency list for this directory.
+D:/project/my_project/llama_test/tools/llama.cpp/CMakeLists.txt
+D:/project/my_project/llama_test/tools/llama.cpp/cmake/build-info.cmake
+D:/project/my_project/llama_test/tools/llama.cpp/cmake/common.cmake
+D:/project/my_project/llama_test/tools/llama.cpp/cmake/license.cmake
+D:/project/my_project/llama_test/tools/llama.cpp/cmake/llama-config.cmake.in
+D:/project/my_project/llama_test/tools/llama.cpp/cmake/llama.pc.in
+D:/project/my_project/llama_test/tools/llama.cpp/ggml/cmake/common.cmake
+D:/software/cmake/share/cmake-3.30/Modules/BasicConfigVersion-SameMajorVersion.cmake.in
+D:/software/cmake/share/cmake-3.30/Modules/CMakePackageConfigHelpers.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CheckIncludeFileCXX.cmake
+D:/software/cmake/share/cmake-3.30/Modules/FindGit.cmake
+D:/software/cmake/share/cmake-3.30/Modules/FindPackageHandleStandardArgs.cmake
+D:/software/cmake/share/cmake-3.30/Modules/FindPackageMessage.cmake
+D:/software/cmake/share/cmake-3.30/Modules/GNUInstallDirs.cmake
+D:/software/cmake/share/cmake-3.30/Modules/WriteBasicConfigVersionFile.cmake

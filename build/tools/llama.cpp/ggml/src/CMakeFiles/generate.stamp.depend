@@ -1,0 +1,16 @@
+# CMake generation dependency list for this directory.
+D:/project/my_project/llama_test/tools/llama.cpp/ggml/cmake/common.cmake
+D:/project/my_project/llama_test/tools/llama.cpp/ggml/src/CMakeLists.txt
+D:/project/my_project/llama_test/tools/llama.cpp/ggml/src/ggml-cpu/cmake/FindSIMD.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CMakeParseImplicitLinkInfo.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CheckCSourceRuns.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CheckCXXCompilerFlag.cmake
+D:/software/cmake/share/cmake-3.30/Modules/CheckCXXSourceCompiles.cmake
+D:/software/cmake/share/cmake-3.30/Modules/FindOpenMP.cmake
+D:/software/cmake/share/cmake-3.30/Modules/FindPackageHandleStandardArgs.cmake
+D:/software/cmake/share/cmake-3.30/Modules/FindPackageMessage.cmake
+D:/software/cmake/share/cmake-3.30/Modules/Internal/CheckCompilerFlag.cmake
+D:/software/cmake/share/cmake-3.30/Modules/Internal/CheckFlagCommonConfig.cmake
+D:/software/cmake/share/cmake-3.30/Modules/Internal/CheckSourceCompiles.cmake
+D:/software/cmake/share/cmake-3.30/Modules/Internal/CheckSourceRuns.cmake

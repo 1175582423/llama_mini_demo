@@ -1,0 +1,8 @@
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml.c;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-base.dir\Release\ggml.c.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-base.dir\Release\ggml.cpp.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-alloc.c;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-base.dir\Release\ggml-alloc.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-backend.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-base.dir\Release\ggml-backend.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-opt.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-base.dir\Release\ggml-opt.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-threading.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-base.dir\Release\ggml-threading.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\ggml-quants.c;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-base.dir\Release\ggml-quants.obj
+D:\project\my_project\llama_test\tools\llama.cpp\ggml\src\gguf.cpp;D:\project\my_project\llama_test\build\tools\llama.cpp\ggml\src\ggml-base.dir\Release\gguf.obj

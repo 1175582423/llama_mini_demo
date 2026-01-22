@@ -1,0 +1,10 @@
+^D:\PROJECT\MY_PROJECT\LLAMA_TEST\TOOLS\LLAMA.CPP\GGML\SRC\CMAKELISTS.TXT
+setlocal
+D:\software\cmake\bin\cmake.exe -SD:/project/my_project/llama_test -BD:/project/my_project/llama_test/build --check-stamp-file D:/project/my_project/llama_test/build/tools/llama.cpp/ggml/src/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

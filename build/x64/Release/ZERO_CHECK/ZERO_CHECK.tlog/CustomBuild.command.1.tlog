@@ -1,0 +1,10 @@
+^D:\PROJECT\MY_PROJECT\LLAMA_TEST\BUILD\CMAKEFILES\C5294569182648AC5DC4F658FDF4BE16\GENERATE.STAMP.RULE
+setlocal
+D:\software\cmake\bin\cmake.exe -SD:/project/my_project/llama_test -BD:/project/my_project/llama_test/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/project/my_project/llama_test/build/llama_inference_demo.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
