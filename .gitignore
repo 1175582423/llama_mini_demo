@@ -1,0 +1,11 @@
+# Build output
+/build/
+/bin/
+/*.exe
+/*.o
+
+# IDE / OS files
+*.vs
+*.vscode
+*.user
+*.DS_Store
